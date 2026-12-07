@@ -37,6 +37,7 @@
     <string name="hewan_tambah">Tambah Hewan</string>
     <string name="hewan_edit_judul">Ubah Hewan</string>
     <string name="hewan_tambah_judul">Tambah Hewan Baru</string>
+    <string name="btn_coba_lagi">Coba lagi</string>
     <string name="hewan_hapus_konfirmasi">Yakin ingin menghapus hewan ini?</string>
     <string name="hewan_berhasil_ditambah">Data hewan berhasil ditambahkan</string>
     <string name="hewan_berhasil_diubah">Data hewan berhasil diubah</string>
